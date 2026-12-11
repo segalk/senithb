@@ -452,7 +452,7 @@
       summary: 'Calorie apps don’t know string hoppers, kottu or a plate of rice and curry, so I was logging my meals in a long ChatGPT thread instead. This is the app I’m designing and building to replace it: research to a styled Android build in under two weeks, with AI as my research, review and build partner. A living case study — it grows with each release.',
       client: 'Personal project',
       product: 'Android app, in development — v0.2.0 built, AI release next',
-      role: 'Product designer and decision maker — research, UX, visual design, and directing an AI build partner',
+      role: 'Product designer \u2014 research, UX, visual design, and an AI-assisted build',
       timeline: 'December 2026 — ongoing',
       tools: 'Figma, FigJam, Claude Code, Flutter',
       sourcingNote: 'This is a personal project in active development. The app is private and not on any store, and “Calorie Checker” is a working name: the brand and logo come later. Screens show a made-up demo profile (“Maya”), not real health data. I made every product and design decision; Claude worked as my research, review and engineering partner, and the Figma files, reviews and code came out of that collaboration.',
