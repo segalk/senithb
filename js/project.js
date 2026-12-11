@@ -444,6 +444,172 @@
           ]
         }
       ]
+    },
+    {
+      id: 8,
+      title: 'Calorie Checker — a calorie app that knows rice and curry',
+      category: 'UX & Product',
+      summary: 'Calorie apps don’t know string hoppers, kottu or a plate of rice and curry, so I was logging my meals in a long ChatGPT thread instead. This is the app I’m designing and building to replace it: research to a styled Android build in under two weeks, with AI as my research, review and build partner. A living case study — it grows with each release.',
+      client: 'Personal project',
+      product: 'Android app, in development — v0.2.0 built, AI release next',
+      role: 'Product designer and decision maker — research, UX, visual design, and directing an AI build partner',
+      timeline: 'December 2026 — ongoing',
+      tools: 'Figma, FigJam, Claude Code, Flutter',
+      sourcingNote: 'This is a personal project in active development. The app is private and not on any store, and “Calorie Checker” is a working name: the brand and logo come later. Screens show a made-up demo profile (“Maya”), not real health data. I made every product and design decision; Claude worked as my research, review and engineering partner, and the Figma files, reviews and code came out of that collaboration.',
+
+      cover: 'images/work/calorie-checker/cover.webp',
+      gallery: [],
+
+      overview: 'I wanted one thing: to know what I’m eating without the homework. My routine was to photograph each meal and post it into one long ChatGPT thread that held my diet and gym plan. It worked, sort of. Calorie Checker is a personal Android app that takes the parts that worked — a photo or a few words is enough — and adds the parts a chat thread can’t do. I ran it like a real product: problem statement, personas, a story map, nine rounds of wireframes, a design system, a production build, and a structured review before every phase.',
+      challenge: 'The chat thread had four problems. I had to re-explain my goals every time. I couldn’t browse what I ate last Tuesday. There were no daily totals. And there was no weight trend, so I couldn’t tell if the plan was working. Mainstream calorie apps solve those, but they fail on the food. Their databases are built around packaged Western products. Search for string hoppers, parippu or chicken kottu and you get nothing, or a guess with no portion that makes sense — nobody weighs a plate of rice and curry in grams. So the real problem was two problems: a tracking experience that remembers you, and food data that knows a Sri Lankan plate as well as a bowl of oats.',
+      challengeImage: {
+        src: 'images/work/calorie-checker/discovery.webp',
+        alt: 'A FigJam discovery board: a problem statement, a table of client decisions, a proto-persona table, a first-week journey map, UX risks and design principles as sticky notes, and a section titled “Current workaround: a ChatGPT thread” with five pain points in red and what the app does instead in green.',
+        caption: 'Discovery board — the problem statement, proto-personas, a first-week journey, and the ChatGPT workaround broken into pain points and answers.'
+      },
+      solution: 'An app that remembers you and knows your food. Setup asks one question per screen and works out daily calorie, protein and fibre targets from your body details and goal. Every meal slot opens the same Add food sheet: search a dish, pick a portion in the unit you actually eat (a plate, ten string hoppers, two tablespoons of sambol), and keep adding to a meal basket. Today shows what’s left in a ring, not a spreadsheet. History is browsable by day, with a weight tab one tap away. The camera — snap a photo and the AI names the dishes and portions — is designed and comes in the next release; the important decision is that the AI only ever names the food. The nutrients always come from a sourced food table, so the numbers stay honest even when the photo is hard.',
+      highlights: [
+        'One Add food sheet for every meal slot: search, Recent and Saved, with portions in plates, pieces and tablespoons rather than grams',
+        '174 Sri Lankan dishes researched from published sources, plus 1,777 common world foods, in one search with no cuisine bias',
+        'The AI names the dishes; the numbers come from the food table — so a hard photo can be corrected without the maths going wrong',
+        'Encourage, never judge: no red for going over target, a calm amber heads-up instead'
+      ],
+      results: 'In nine days I went from a problem statement to a styled Android build. Version 0.2.0 has every feature that runs on the phone — setup, Today, Add food and search, meal details, history, weight tracking, reminders and profile editing — in light and dark mode, backed by 49 automated tests. The AI camera is fully designed, including its failure states, and an accuracy test with real meals is under way to decide how much the app should trust a photo. I’m the only user for now; family testing follows the AI release.',
+      sections: [
+        {
+          heading: 'Who it’s for, and what comes first',
+          body: 'I wrote four proto-personas from people around me — the busy office worker who gives up on manual logging, the gym-goer chasing protein, the vegetarian whose food apps ignore her meals, the older user who\u2019s been told to watch their weight and wants large text and gentle tips — and a first-week journey that marks where people quit: the first time a result looks wrong, and the first day they skip. Then I built a user story map left to right along that journey, with the release lines drawn through it. Release 1 is the core: set up, log, track the day, see progress. Voice and saved meals come next, and an “Ask the app” assistant after that. Drawing those lines early is what let me say no to good ideas without losing them.',
+          image: {
+            src: 'images/work/calorie-checker/story-map.webp',
+            alt: 'A FigJam user story map. Four blue journey steps across the top — set up profile, snap and check, track my day, get guidance — with yellow version 1 stories and pink later-release stories stacked below each, a grey “Later” row underneath, a list of version 1 user stories, and a flow diagram from opening the app to the Today screen.',
+            caption: 'The story map and version 1 user stories. Release lines run through the map, so scope is a visible decision rather than a feeling.'
+          }
+        },
+        {
+          heading: 'The principles I set before drawing',
+          items: [
+            'Progressive disclosure. One question per setup screen with a progress bar, goal first because it’s what people care about. The plan shows three numbers; everything else sits behind “See all targets”.',
+            'Never a blocking prompt. Saving a repeat meal is an auto-hiding snackbar and a star, never a “Save this?” dialog in the way.',
+            'Type a number, don’t step it. Weight opens the number keyboard pre-filled with the last value — no plus and minus arrows.',
+            'Voice as an alternative, not a gimmick. When your hands are busy or you’re driving, you can say your goal or describe a meal.',
+            'Encourage, never judge. Over target is amber with a suggestion, never red. The app is a coach, not a scale that shouts.'
+          ]
+        },
+        {
+          heading: 'Nine rounds of wireframes, none overwritten',
+          body: 'My one process rule: never overwrite a design. Every round of feedback became a new numbered version with its own prototype, so I could always go back and compare. Over eight days that came to nine versions. Most of the change was invisible at a glance — the Today screen barely moved between version 1 and version 9 — but the paths around it changed a lot.',
+          image: {
+            src: 'images/work/calorie-checker/wireframes-today-v1-v9.webp',
+            alt: 'Two low-fidelity Today wireframes side by side. Version 1 has a calorie ring, three nutrient bars and a plain meal list. Version 9 adds a weight row with an Update button, Add links on empty meal slots and a bottom navigation with a centre camera button.',
+            caption: 'Today in wireframes v1 (left) and v9 (right). The screen stayed stable; the work was in how food gets added.'
+          }
+        },
+        {
+          heading: 'One way to add food',
+          body: 'The clearest example is adding food. In version 6 the camera carried labels and links for every way in — say it, type it, search — and in version 7 the Add food sheet had Snap, Say it and Type it tiles above the search box. It looked helpful and it was confusing: two places to start, and a free user tapping Snap would hit a paywall for something search could do. In version 8 I split it cleanly. The Add food sheet has no AI at all — a meal chip, search, Recent and Saved — and every meal slot opens that same sheet. All AI lives in the camera, which became minimal: shutter in the centre, Gallery, Search and a mic as icons with small labels, and a dashed plate guide instead of instructions. The rule underneath: free users must never have to go through the camera to search.',
+          image: [
+            {
+              src: 'images/work/calorie-checker/add-food-v7-v8.webp',
+              alt: 'Two Add food bottom sheet wireframes. On the left, version 7 has a search box with Snap, Say it and Type it tiles below it, then Recent and Saved. On the right, version 8 has only the meal chip, the search box, Recent and Saved.',
+              caption: 'Add food in v7 (left) and v8 (right): the AI tiles left the sheet, and the search box became the way to type.'
+            },
+            {
+              src: 'images/work/calorie-checker/camera-v6-v8.webp',
+              alt: 'Three camera wireframes. Version 6 has a viewfinder, a text label, Say it, Type it and Search links, and Gallery and Saved meals beside the shutter. Version 7 adds a meal chip and an “Other ways to add” link. Version 8 has a dashed plate circle, and a bottom row of Gallery, shutter, Search and a mic.',
+              caption: 'The camera across v6, v7 and v8 — from labels and links to a dashed plate guide and four icons.'
+            }
+          ]
+        },
+        {
+          heading: 'A review gate before every phase',
+          body: 'Designing alone, the danger is that nobody argues with you. So before each phase — wireframes, tech plan, styling, each build — I ran a structured review with Claude playing a panel of roles, thirteen by the end: product, project management, architecture, mobile, AI, security and privacy, nutrition accuracy, QA, DevOps, monetization, brand, usability heuristics and accessibility. Each review ended with a verdict and a short list of decisions for me. Three decisions show what it changed. It split the build into releases, so the AI wasn’t blocking everything else. It gave me the pricing rule I now design against: anything that costs money per use (the AI) is Pro, everything that runs on the phone is free, and the user’s own data is never gated. And the accessibility pass on the first styled screens produced eleven fixes — stronger borders, 48dp tap targets, a pill on the active tab, screen-reader labels — before a line of styling code was written.'
+        },
+        {
+          heading: 'Choosing a look — and pausing to choose a brand',
+          body: 'I explored three visual directions on the same Today screen: fresh and calm (leaf green, Inter), a warm Sri Lankan kitchen (curry leaf and turmeric on coconut cream), and bright and playful (teal and coral, rounded Nunito). Then I asked to see a few more screens in each, and dark mode for all three, before deciding. Halfway through I stopped: the directions felt generic because there was no brand behind them. So I wrote a brand brief — positioning “the calorie app that knows rice and curry”, personality warm, knowledgeable, honest — and explored three brand routes. In the end I kept the colours of direction C and parked the name and logo for later, which is why this is still a working name.',
+          image: [
+            {
+              src: 'images/work/calorie-checker/directions-v1.webp',
+              alt: 'Three visual directions side by side, each with a palette, a type sample and the same Today screen: A in leaf green on soft white, B in curry-leaf green and turmeric on cream, C in teal and coral on cool white.',
+              caption: 'Directions A, B and C on the same Today screen. Same layout and content; only colour, type and shape change.'
+            },
+            {
+              src: 'images/work/calorie-checker/directions-v3-dark.webp',
+              alt: 'Dark-mode versions of the three directions, each shown across a setup step, Today, a meal result with a food photo, and a weight history screen.',
+              caption: 'Directions in dark mode, across four screens each — the round that made C the choice.'
+            }
+          ]
+        },
+        {
+          heading: 'A design system, then the screens',
+          body: 'From the chosen direction I built the system first: colour variables with light and dark modes, a Nunito type scale with fixed line heights, spacing and radius tokens, shadows, twenty-two icons and about twenty-five components — meal chip, PRO badge, bottom sheet, list row, calorie ring, nav bar. The contrast rules are written on the system itself: only white text on teal, always dark text on coral, small teal text uses a darker shade, and over target is amber, never red. Then I styled eleven key screens in light and dark, including the states people rarely design: the AI analysing, a photo it can’t read, and no internet.',
+          image: [
+            {
+              src: 'images/work/calorie-checker/design-system-v2.webp',
+              alt: 'The design system v2 page in Figma: colour variables in light and dark, Nunito text styles, icons, and components including buttons, chips, a PRO badge, bottom sheets, list rows, search box, calorie ring and navigation bar, with an accessibility rules panel.',
+              caption: 'Design system v2 — tokens, components and the accessibility rules, rebuilt after the heuristic and accessibility review.'
+            },
+            {
+              src: 'images/work/calorie-checker/styled-light-dark.webp',
+              alt: 'Four styled screens: Today in light and dark, and a meal result in light and dark showing a rice and curry photo with labelled dishes, a calorie total, a question about coconut milk and an editable item list.',
+              caption: 'Styled screens in light and dark. The meal result asks its one question before the food list, so it isn’t hidden under Save.'
+            },
+            {
+              src: 'images/work/calorie-checker/ai-flow.webp',
+              alt: 'Three styled screens of the photo flow: the camera with a meal chip and dashed plate guide, the meal result with labelled dishes, and a sheet saying “I can’t see this clearly” with Retake photo and Search a dish instead.',
+              caption: 'The AI flow as designed for the next release: snap, a result you can correct, and an honest “I can’t see this clearly”.'
+            }
+          ]
+        },
+        {
+          heading: 'The food data problem',
+          body: 'None of this works if the numbers are wrong. I built a Sri Lankan dish table of 174 dishes — calories, protein, fat, carbs, fibre and six minerals, per portion and per 100 g — each traced to a source: lab-measured Sri Lankan snack data, the USDA database, the Indian Nutrient Databank, and recipe calculation where nothing else existed. When I noticed I also eat oats, cornflakes and the odd English breakfast, I widened the scope rather than bolt on a second database: 1,777 common world foods from USDA, in the same search, with no cuisine bias. Each dish carries its own units, so kottu is counted in plates and string hoppers in pieces.',
+          image: {
+            src: 'images/work/calorie-checker/food-search.webp',
+            alt: 'Three app screens: searching “kottu” with results for egg, chicken, vegetable and cheese kottu; a portion sheet for chicken kottu with half, one, one and a half, two and three plate options and a calorie total; and the Add food sheet with a meal basket bar showing one item added to dinner.',
+            caption: 'Search, portion and meal basket in the built app. Portions are in plates, not grams.'
+          }
+        },
+        {
+          heading: 'Building it — and the lesson',
+          body: 'The first build, v0.1, was coded from the wireframes rather than the styled design. It worked, and it looked like a default Android app: right logic, wrong product. Seeing it on my phone was the most useful moment in the project. I set a new rule: apps are coded from the styled design system, never from wireframes, and no unstyled build ships. The next release, v0.2.0, turned the Figma tokens into the app’s theme, matched every screen side by side against Figma in light and dark, and shipped every feature that doesn’t need AI in one go, instead of drip-feeding half-finished screens.',
+          image: [
+            {
+              src: 'images/work/calorie-checker/v01-figma-v02.webp',
+              alt: 'Three Today screens side by side. Left: v0.1, a default Material layout with outlined cards, a progress bar and a floating Add food button. Middle: the styled Figma design with a calorie ring, weight row and teal bottom navigation. Right: v0.2.0, the built app, closely matching the Figma design.',
+              caption: 'Today in v0.1 (coded from wireframes), the Figma design, and v0.2.0 (coded from the design system).'
+            },
+            {
+              src: 'images/work/calorie-checker/app-v02.webp',
+              alt: 'Four screens from the built v0.2.0 app: Today, the History weight tab with a trend chart and weigh-ins, My profile with editable rows, and Today in dark mode.',
+              caption: 'v0.2.0 — Today, weight history, My profile, and dark mode.'
+            }
+          ]
+        },
+        {
+          heading: 'Testing the AI with real meals',
+          body: 'Before the camera ships, I’m testing whether a photo can be trusted at all. I’m photographing about thirty real meals over two weeks — rice and curry, breakfasts, kottu and fried rice, short eats, snacks, and some non-Sri Lankan food — two angles each, with a note of what was on the plate. Each photo runs through several AI models three ways: photo only, photo with a short hint, and the planned app design, where the AI returns dishes and portions and the numbers come from the food table. A meal passes if it lands within 20% of the reference. The result decides the design: 70% or better and the app leads with the photo, 50 to 70% and it keeps a confirm step, below that and typing leads while the photo only suggests dishes. The test is still running; I’ll add the results here.'
+        },
+        {
+          heading: 'What’s next',
+          items: [
+            'The AI release: Snap it, describing a meal in words, and setting a goal in your own words — behind a small private server that holds the AI key.',
+            'Free and Pro, built as designed: everything on the phone free, AI as Pro, with a family invite instead of billing for now.',
+            'Accuracy test results, and whatever they change in the camera flow.',
+            'A name and a logo, then family testing.'
+          ]
+        },
+        {
+          heading: 'What I’ve learned so far',
+          items: [
+            'Never overwriting a design is a superpower. Nine numbered versions meant every decision could be revisited, and arguments were settled by looking rather than remembering.',
+            'Scope lines belong on the story map. Drawing the releases through the map early made every “not now” a decision instead of an omission.',
+            'Wireframes are not a spec for code. The v0.1 build proved it in an afternoon: the styled design system is the spec.',
+            'Design the failure states with the happy path. The “I can’t see this clearly” sheet shaped the result screen as much as the result itself.',
+            'AI is a fast collaborator and a poor decider. It drafted, reviewed and built at a pace I couldn’t alone — but every review ended in decisions only I could make, and that’s where the product came from.'
+          ]
+        }
+      ]
     }
   ].map(function (p) {
     p.summary = p.summary || 'Simplifying wayfinding across a dense enterprise platform.';
