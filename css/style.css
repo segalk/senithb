@@ -528,7 +528,13 @@ nav { position: relative; }
 
 /* ---------- Case Studies ---------- */
 .case-studies { background: var(--surface-alt); }
-.case-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+/* A featured card (the newest, in-progress case study) spans two columns so
+   five cards fill two rows on desktop (2 + 1, then 3) and the 2-column tablet
+   grid (2, then 2 + 2). Its thumbnail is wider to keep about the same height as its
+   neighbours; on one column it falls back to the normal 4:3 card. */
+.case-card.is-featured { grid-column: span 2; }
+.case-card.is-featured .thumb-block { aspect-ratio: 2.75 / 1; }
 .case-card { display: block; }
 .case-card .thumb-block { aspect-ratio: 4 / 3; }
 .case-card .info { padding-top: 16px; }
@@ -1115,6 +1121,8 @@ body.lightbox-open { overflow: hidden; }
   .contact-aside, .modal-inner { padding: 24px; }
   .submit-btn { width: 100%; justify-content: center; }
   .work-grid, .case-grid { grid-template-columns: 1fr; }
+  .case-card.is-featured { grid-column: auto; }
+  .case-card.is-featured .thumb-block { aspect-ratio: 4 / 3; }
   .project-gallery { grid-template-columns: 1fr; }
   .project-meta { grid-template-columns: 1fr 1fr; }
   .project-nav { flex-direction: column; }
