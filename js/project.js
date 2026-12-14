@@ -610,6 +610,70 @@
           ]
         }
       ]
+    },
+    {
+      id: 9,
+      title: 'Dark Theme for IFS Cloud',
+      category: 'UX & Product',
+      summary: 'IFS Cloud had no dark theme. I made the case for one, built the concept on a doll-house model \u2014 surfaces lighten as they come toward you, text stays one absolute value \u2014 and led it from research through to handover.',
+      client: 'IFS',
+      product: 'IFS Cloud',
+      role: 'Lead Designer \u2014 initiated and owned',
+      timeline: '2022',
+      tools: 'Figma',
+      cover: 'images/work/dark-theme/doll-house.webp',
+      gallery: [],
+
+      sourcingNote: 'This case study covers my design contribution to a shipped theming capability. Public IFS documentation and IFS\'s own community forum are referenced for context. The reasoning is my own account. The design artefacts \u2014 Figma files, research material, specifications \u2014 belong to IFS and stay with them. The diagrams on this page were drawn for this case study and use illustrative values.',
+
+      overview: 'Dark theme for IFS Cloud, shipped in 2022 as one of the core areas of the Visual Uplift programme. I initiated it. I believed the product needed a dark theme, started it as a pilot, researched and tested the approach, and it became a real piece of the programme. I was the lead designer throughout \u2014 the concept, the surface and colour system, the build in Figma, and handover to engineering \u2014 with the other designers on the team supporting the rollout.',
+
+      challenge: 'IFS Cloud had no dark theme. A competitor review showed two patterns: some products shipped one as a first-class part of the interface, and others had never built one, leaving their users to install third-party browser plugins to force one. The second group was the more useful finding. People were working around the absence, which meant the demand was real rather than assumed. Our own users working long sessions were asking for it directly.',
+
+      solution: 'The model came from a doll house. Look into one and the surfaces nearest you catch the most light; everything further back falls away. Applied to the interface, elevation became a question of lightness rather than shadow \u2014 the closer a surface sits to the user, the lighter its fill. The page background sits furthest back and darkest, containers and panels step up from it, and the surfaces a user acts on directly sit nearest and lightest. One rule decided every surface value in the theme. Text was deliberately exempt: a single absolute value at every depth, light glowing in the dark however deep the level. Because only the surfaces move, contrast stopped being something to decide per component.',
+
+      highlights: [
+        'A doll-house model \u2014 surfaces lighten as they come toward the user, so elevation reads without the shadow a dark interface cannot show',
+        'Text held at one absolute value across every level, which took contrast out of per-component decision-making',
+        'Rolled out across releases by surface area \u2014 general interface first, then page detail, then modes'
+      ],
+
+      results: 'A complete light and dark pair shipped in 2022 as part of the Visual Uplift. The rollout across the application was scoped by release rather than held for a single switch: the general interface and the dashboard went first, page-level detail followed, and modes needing their own colour decisions came after. Theme selection sits in IFS Cloud\'s personalization settings and is documented in IFS\'s current user guide.',
+
+      sections: [
+        {
+          heading: 'The system, in two parts',
+          body: 'The doll house governs surfaces. Each level steps lighter as it comes toward the user, which is what makes elevation legible on a display where a drop shadow has almost nothing to land on. Text does not take part in that at all \u2014 it holds one value wherever it sits. The pairing is deliberate: a system where both halves move needs a contrast check at every intersection, and a system where only one half moves needs the check once.',
+          image: [
+            {
+              src: 'images/work/dark-theme/elevation-ladder.webp',
+              alt: 'A table of five surface levels \u2014 base, container, surface, raised and control \u2014 each with a colour swatch, a hex value, the size of the step up from the level below it, and the interface role it carries.',
+              caption: 'Elevation as lightness. Illustrative values drawn for this case study.'
+            },
+            {
+              src: 'images/work/dark-theme/text-value.webp',
+              alt: 'A table showing one text colour measured against all five surface levels. Contrast falls from 16.73:1 on the darkest surface to 8.98:1 on the lightest, every row passing the 4.5:1 minimum for body text.',
+              caption: 'One text value across the whole range. The tightest pairing still clears the body-text minimum twice over.'
+            }
+          ]
+        },
+        {
+          heading: 'What the research changed',
+          body: 'I started with a competitor review: who had a dark theme, how they had built it, and what each approach cost them. Products treating dark as a first-class theme could keep it consistent. Products that had never built one left users installing third-party browser plugins, which produced an inconsistent interface the vendor did not control and could not support. That second case is what moved the argument internally \u2014 if people will install a plugin to get a worse version of a thing, the thing is wanted.'
+        },
+        {
+          heading: 'Rolling it out',
+          body: 'The theme shipped as a complete light and dark pair, and the rollout across the application was scoped by release rather than held for one switch. The general interface and the dashboard went first. Page-level detail followed. Modes that needed their own colour decisions \u2014 edit being the clearest \u2014 came after that. Each release carried a finished surface rather than a partial one.'
+        },
+        {
+          heading: 'Sources and disclosure',
+          body: 'Public product documentation and IFS\'s own community forum are included as contextual reference for the shipped capability. The diagrams on this page are original work made for this case study and use illustrative values, not the production palette. No internal design files, research materials, prototypes or proprietary artefacts are included.',
+          links: [
+            { label: 'Theme colour change in IFS Cloud \u2014 IFS Community', url: 'https://community.ifs.com/framework-experience-infrastructure-cloud-integration-dev-tools-50/color-change-in-cloud-application-22r1-theme-color-25083' },
+            { label: 'Theme selection \u2014 IFS Cloud user documentation', url: 'https://docs.ifs.com/ifsclouddocs/26r1/UserGuide/ActivityPersonalization.htm' }
+          ]
+        }
+      ]
     }
   ].map(function (p) {
     p.summary = p.summary || 'Simplifying wayfinding across a dense enterprise platform.';
