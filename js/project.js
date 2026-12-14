@@ -765,15 +765,6 @@
 
   document.title = project.title + ' — Senith B.';
 
-  // The back link reflects where the visitor actually came from (Work grid
-  // vs Case Studies grid), rather than always pointing back to Work — both
-  // grids link to this same detail page, distinguished only by ?from=.
-  if (getParam('from') === 'case-studies') {
-    var backLink = document.getElementById('projectBackLink');
-    if (backLink) backLink.href = 'index.html#case-studies';
-    setText('projectBackLabel', 'Back to Case Studies');
-  }
-
   setText('projectCategory', project.category);
   setText('projectTitle', project.title);
   setText('projectSummary', project.summary);
